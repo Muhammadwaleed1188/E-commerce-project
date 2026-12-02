@@ -32,9 +32,9 @@ class TokenResponse(BaseModel):
     token_type: str
 
 
-# =========================
+# ================
 # PRODUCT SCHEMAS
-# =========================
+# ================
 
 class product_create(BaseModel):
     product_name: str
@@ -71,9 +71,9 @@ class Product_response(BaseModel):
         from_attributes = True
 
 
-# =========================
+# ===============
 # CART SCHEMAS
-# =========================
+# ===============
 
 class Cart_create(BaseModel):
     product_id: int
