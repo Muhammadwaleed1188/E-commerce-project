@@ -8,11 +8,9 @@ from ..auth import get_current_user
 
 
 router = APIRouter(prefix="/cart")
-
-
-# ==========================================
+
 # ADD PRODUCT TO CART
-# ==========================================
+
 
 @router.post("/", response_model=Cart_response)
 def create_cart(
@@ -45,9 +43,9 @@ def create_cart(
     return new_cart
 
 
-# ==========================================
+
 # GET LOGGED-IN USER'S CART
-# ==========================================
+
 
 @router.get("/", response_model=list[Cart_response])
 def get_cart(
@@ -62,9 +60,7 @@ def get_cart(
     return cart_items
 
 
-# ==========================================
-# UPDATE CART QUANTITY
-# ==========================================
+# UPDATE CART QUANTITY
 
 @router.put("/{cart_id}", response_model=Cart_response)
 def update_cart(
@@ -93,9 +89,8 @@ def update_cart(
     return cart_item
 
 
-# ==========================================
+
 # DELETE CART ITEM
-# ==========================================
 
 @router.delete("/{cart_id}")
 def delete_cart(
