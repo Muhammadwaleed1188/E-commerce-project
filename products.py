@@ -10,9 +10,9 @@ from ..auth import get_current_user
 router = APIRouter(prefix="/products")
 
 
-# ==========================================
+# ==================
 # CREATE PRODUCT
-# ==========================================
+# ==================
 
 @router.post("/", response_model=Product_response)
 def create_product(
@@ -38,9 +38,9 @@ def create_product(
     return new_product
 
 
-# ==========================================
+# =====================================
 # GET ALL PRODUCTS OF LOGGED-IN USER
-# ==========================================
+# =====================================
 
 @router.get("/my-products", response_model=list[Product_response])
 def get_my_products(
@@ -78,9 +78,9 @@ def get_product(
     return product
 
 
-# ==========================================
+# ================
 # UPDATE PRODUCT
-# ==========================================
+# ================
 
 @router.put("/{product_id}", response_model=Product_response)
 def update_product(
@@ -112,9 +112,9 @@ def update_product(
     return product
 
 
-# ==========================================
+# ==================
 # DELETE PRODUCT
-# ==========================================
+# ==================
 
 @router.delete("/{product_id}")
 def delete_product(
